@@ -16,7 +16,7 @@ I use AI platforms and local LLMs every day to:
 - Membership and login for 1M+ player accounts (OAuth2, OTP, 2FA)
 - Top-up, QR and PromptPay payments, and in-game item delivery
 - Web mini-games and campaign activities
-- System design, code review and mentoring
+- System design, code review, and mentoring
 
 ### 🛠️ Main tools
 
@@ -35,4 +35,4 @@ Most of my work is in private repositories, so the projects here are mainly smal
 - Website: [natpakal-profiles.web.app](https://natpakal-profiles.web.app/)
 - LinkedIn: [natpakal-jam-kunaporntham](https://www.linkedin.com/in/natpakal-jam-kunaporntham/)
 
-⚡ Outside work, I'm a dev who needs money for new airsoft guns, skateboards and electric unicycles 🤩
+⚡ Outside of work, I'm a dev who needs money for new airsoft guns, cameras, and an electric scooter 🤩
